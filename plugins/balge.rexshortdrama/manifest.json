@@ -2,7 +2,7 @@
   "api": 1,
   "id": "balge.rexshortdrama",
   "name": "Muvyo短剧",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "min_mv_version": "4.0.8",
   "author": "balge",
   "entry": "main.js",
@@ -15,6 +15,13 @@
     }
   },
   "capabilities": {
-    "content": { "categories": true, "search": true }
+    "content": {
+      "categories": true,
+      "search": true
+    }
+  },
+  "release_notes": "在插件设置中列出 NAS 短剧服务访问的上游网站及各自用途。",
+  "settings": {
+    "description": "Muvyo短剧通过「连接设置」中填写的服务地址访问你的 NAS。\n\nNAS 短剧服务访问的网站\n• api-store.qmplaylet.com（七猫推荐、新剧、搜索和详情）\n• api-read.qmplaylet.com（七猫分集目录与播放信息）\n• cdn.wtzw.com（剧集封面）\n• cdn-vod-playlet.wtzw.com（视频文件、HLS 清单和分片）\n• api-gw.wtzw.com（标准 HLS 播放密钥）"
   }
 }

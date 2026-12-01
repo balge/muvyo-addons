@@ -1,11 +1,11 @@
 {
  "name": "Muvyo短剧",
- "sequence": 13,
+ "sequence": 14,
  "plugins": [
   {
    "id": "balge.rexshortdrama",
    "name": "Muvyo短剧",
-   "version": "0.1.1",
+   "version": "0.1.2",
    "description": "在 Vyo 虚拟库浏览并播放自建短剧服务提供的内容。",
    "author": "balge",
    "path": "plugins/balge.rexshortdrama",
