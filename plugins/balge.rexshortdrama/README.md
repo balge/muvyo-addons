@@ -12,7 +12,7 @@
 
 | 平台 | 授权域名规则 |
 | --- | --- |
-| 七猫 | `api-store.qmplaylet.com`、`api-read.qmplaylet.com`、`*.wtzw.com` |
+| 七猫 | `*.qmplaylet.com`、`*.wtzw.com` |
 | 星芽 | `app.whjzjx.cn`、`u.shytkjgs.com`、`qiniu.rongjuwh.cn`、`http://qcapp.xingya.com.cn`、`http://qiniu.jxkfxz.com` |
 | 喜番 | `tube.e.kuaishou.com`、`*.adukwai.com` |
 | 河马 | `www.kuaikaw.cn`、`freevideo.zqqds.cn`、`seoali.zqkanshu.com`、`*.cbread.cn` |
@@ -20,7 +20,7 @@
 | 围观 | `api.drama.9ddm.com`、`*.cdn.drama.9ddm.com` |
 | 柚漫 | `yo.baidu.com`、`*.bdstatic.com` |
 | 火龙 | `pbacc.kairos.qq.com`、`h5vv6.video.qq.com`、`*.tc.qq.com`、`vcover-vt-pic.puui.qpic.cn` |
-| 红果 | `api5-normal-sinfonlineb.fqnovel.com`、`ib.snssdk.com`、`*.fqnovelpic.com` |
+| 红果 | `api5-normal-sinfonlineb.fqnovel.com`、`ib.snssdk.com`、`*.fqnovelpic.com`、`p3-novel.byteimg.com`、`p6-novel.byteimg.com` |
 | 抖音 | `api5-normal-c-hl.amemv.com`、`*.douyinpic.com`、`*.douyinvod.com` |
 
 `*.` 为子域名规则。显式列出的两个 HTTP 地址由星芽提供。

@@ -2,15 +2,15 @@
   "api": 1,
   "id": "balge.rexshortdrama",
   "name": "Muvyo短剧",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "min_mv_version": "4.0.8",
   "author": "balge",
   "entry": "main.js",
   "description": "从十个短剧平台的接口获取目录和详情，并访问授权的封面与播放 CDN。",
+  "release_notes": "修复红果剧集详情的 HTTPS 封面，详情暂缺封面时使用同一作品的列表封面。修复火龙在插件沙箱中无法发起播放请求的问题。",
   "permissions": {
     "domains": [
-      "api-store.qmplaylet.com",
-      "api-read.qmplaylet.com",
+      "*.qmplaylet.com",
       "*.wtzw.com",
       "app.whjzjx.cn",
       "u.shytkjgs.com",
@@ -35,6 +35,8 @@
       "api5-normal-sinfonlineb.fqnovel.com",
       "ib.snssdk.com",
       "*.fqnovelpic.com",
+      "p3-novel.byteimg.com",
+      "p6-novel.byteimg.com",
       "api5-normal-c-hl.amemv.com",
       "*.douyinpic.com",
       "*.douyinvod.com"
@@ -47,6 +49,6 @@
     }
   },
   "settings": {
-    "description": "授权访问的网站（平台接口、封面和播放 CDN）\n七猫 · api-store.qmplaylet.com、api-read.qmplaylet.com、*.wtzw.com\n星芽 · app.whjzjx.cn、u.shytkjgs.com、qiniu.rongjuwh.cn、http://qcapp.xingya.com.cn、http://qiniu.jxkfxz.com\n喜番 · tube.e.kuaishou.com、*.adukwai.com\n河马 · www.kuaikaw.cn、freevideo.zqqds.cn、seoali.zqkanshu.com、*.cbread.cn\n好看 · sv.baidu.com、*.bdstatic.com\n围观 · api.drama.9ddm.com、*.cdn.drama.9ddm.com\n柚漫 · yo.baidu.com、*.bdstatic.com\n火龙 · pbacc.kairos.qq.com、h5vv6.video.qq.com、*.tc.qq.com、vcover-vt-pic.puui.qpic.cn\n红果 · api5-normal-sinfonlineb.fqnovel.com、ib.snssdk.com、*.fqnovelpic.com\n抖音 · api5-normal-c-hl.amemv.com、*.douyinpic.com、*.douyinvod.com"
+    "description": "授权访问的网站（平台接口、封面和播放 CDN）\n七猫 · *.qmplaylet.com、*.wtzw.com\n星芽 · app.whjzjx.cn、u.shytkjgs.com、qiniu.rongjuwh.cn、http://qcapp.xingya.com.cn、http://qiniu.jxkfxz.com\n喜番 · tube.e.kuaishou.com、*.adukwai.com\n河马 · www.kuaikaw.cn、freevideo.zqqds.cn、seoali.zqkanshu.com、*.cbread.cn\n好看 · sv.baidu.com、*.bdstatic.com\n围观 · api.drama.9ddm.com、*.cdn.drama.9ddm.com\n柚漫 · yo.baidu.com、*.bdstatic.com\n火龙 · pbacc.kairos.qq.com、h5vv6.video.qq.com、*.tc.qq.com、vcover-vt-pic.puui.qpic.cn\n红果 · api5-normal-sinfonlineb.fqnovel.com、ib.snssdk.com、*.fqnovelpic.com、p3-novel.byteimg.com、p6-novel.byteimg.com\n抖音 · api5-normal-c-hl.amemv.com、*.douyinpic.com、*.douyinvod.com"
   }
 }
