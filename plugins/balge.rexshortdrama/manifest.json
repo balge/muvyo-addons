@@ -1,0 +1,20 @@
+{
+  "api": 1,
+  "id": "balge.rexshortdrama",
+  "name": "Muvyo短剧",
+  "version": "0.1.1",
+  "min_mv_version": "4.0.8",
+  "author": "balge",
+  "entry": "main.js",
+  "description": "在 Vyo 虚拟库浏览并播放自建短剧服务提供的内容。",
+  "permissions": {
+    "domains": [],
+    "service": {
+      "label": "Muvyo短剧服务地址",
+      "help": "填写 MediaVault 容器可以访问的服务地址，例如 http://192.168.1.20:25567。"
+    }
+  },
+  "capabilities": {
+    "content": { "categories": true, "search": true }
+  }
+}

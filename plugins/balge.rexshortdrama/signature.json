@@ -18,13 +18,13 @@
   "signature": "qhn2pzM/nc6NGrMHaPzedl8Sb0GkuFFuigjcL+j3sU0HQ4feuYQ2+jlPlzbUPm2OxNeT6juFBRfhjM27kwizCw=="
  },
  "payload": {
-  "plugin_id": "balge.woniu",
-  "version": "1.0.4",
+  "plugin_id": "balge.rexshortdrama",
+  "version": "0.1.1",
   "files": {
-   "README.md": "42881c6c60358f7962711de7f24a734579ce3f40277921b3413d6091fb2b7492",
-   "encrypted.json": "7658ade5ba723af4dff09829f59ab65c25a8709d5a94322c05c1b650e4ecf1a6",
-   "manifest.json": "ee153c622daa9890b2c08abd18d3d42194232003573ac494670000eba481d6d9"
+   "README.md": "4e599bfd13f97a484916586d006f2d1d18add0e75293a717742ed111dcb3dbd8",
+   "encrypted.json": "6bc2703b98e4a746582534bf719a7c5dfb01f3ad1479e2b72ca91703e0380450",
+   "manifest.json": "4eae28dc1103899ebab91429a0e927f71a5d461c2d75586f29fde8a05d22b2f0"
   }
  },
- "signature": "7SWDjlrLDUPAOytpWN3ifXnOifKEtm2j6AtmtISeF1QHJH55y8i3RyyTKGhVm4WBe1oUItWi0lB41grK+dTFDA=="
+ "signature": "aRW53JyQzrHmOhEWm6I+7B96WeAs8bp21zTQuzT3nkrIb5dlBsw30vs+T6DC8tjB3l2ZHngV4z1486t6C9l2Aw=="
 }

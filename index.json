@@ -1,32 +1,14 @@
 {
- "name": "Muvyo Addons",
- "sequence": 12,
+ "name": "Muvyo短剧",
+ "sequence": 13,
  "plugins": [
   {
-   "id": "balge.jying",
-   "name": "聚影",
-   "version": "1.0.2",
-   "description": "搜索聚影的 115 分享与磁力链接。",
+   "id": "balge.rexshortdrama",
+   "name": "Muvyo短剧",
+   "version": "0.1.1",
+   "description": "在 Vyo 虚拟库浏览并播放自建短剧服务提供的内容。",
    "author": "balge",
-   "path": "plugins/balge.jying",
-   "api": 1
-  },
-  {
-   "id": "balge.miniyingshi",
-   "name": "迷你影视",
-   "version": "1.0.1",
-   "description": "搜索迷你影视的 115 分享与磁力链接。",
-   "author": "balge",
-   "path": "plugins/balge.miniyingshi",
-   "api": 1
-  },
-  {
-   "id": "balge.woniu",
-   "name": "蜗牛 4K",
-   "version": "1.0.4",
-   "description": "搜索蜗牛 4K的 115 分享与磁力链接。",
-   "author": "balge",
-   "path": "plugins/balge.woniu",
+   "path": "plugins/balge.rexshortdrama",
    "api": 1
   }
  ],
