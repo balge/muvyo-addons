@@ -2,17 +2,43 @@
   "api": 1,
   "id": "balge.rexshortdrama",
   "name": "Muvyo短剧",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "min_mv_version": "4.0.8",
   "author": "balge",
   "entry": "main.js",
-  "description": "在 Vyo 虚拟库浏览并播放自建短剧服务提供的内容。",
+  "description": "从十个短剧平台的接口获取目录和详情，并访问授权的封面与播放 CDN。",
   "permissions": {
-    "domains": [],
-    "service": {
-      "label": "Muvyo短剧服务地址",
-      "help": "填写 MediaVault 容器可以访问的服务地址，例如 http://192.168.1.20:25567。"
-    }
+    "domains": [
+      "api-store.qmplaylet.com",
+      "api-read.qmplaylet.com",
+      "*.wtzw.com",
+      "app.whjzjx.cn",
+      "u.shytkjgs.com",
+      "qiniu.rongjuwh.cn",
+      "http://qcapp.xingya.com.cn",
+      "http://qiniu.jxkfxz.com",
+      "tube.e.kuaishou.com",
+      "*.adukwai.com",
+      "www.kuaikaw.cn",
+      "freevideo.zqqds.cn",
+      "seoali.zqkanshu.com",
+      "*.cbread.cn",
+      "sv.baidu.com",
+      "*.bdstatic.com",
+      "api.drama.9ddm.com",
+      "*.cdn.drama.9ddm.com",
+      "yo.baidu.com",
+      "pbacc.kairos.qq.com",
+      "h5vv6.video.qq.com",
+      "*.tc.qq.com",
+      "vcover-vt-pic.puui.qpic.cn",
+      "api5-normal-sinfonlineb.fqnovel.com",
+      "ib.snssdk.com",
+      "*.fqnovelpic.com",
+      "api5-normal-c-hl.amemv.com",
+      "*.douyinpic.com",
+      "*.douyinvod.com"
+    ]
   },
   "capabilities": {
     "content": {
@@ -20,8 +46,7 @@
       "search": true
     }
   },
-  "release_notes": "在插件设置中列出 NAS 短剧服务访问的上游网站及各自用途。",
   "settings": {
-    "description": "Muvyo短剧通过「连接设置」中填写的服务地址访问你的 NAS。\n\nNAS 短剧服务访问的网站\n• api-store.qmplaylet.com（七猫推荐、新剧、搜索和详情）\n• api-read.qmplaylet.com（七猫分集目录与播放信息）\n• cdn.wtzw.com（剧集封面）\n• cdn-vod-playlet.wtzw.com（视频文件、HLS 清单和分片）\n• api-gw.wtzw.com（标准 HLS 播放密钥）"
+    "description": "授权访问的网站（平台接口、封面和播放 CDN）\n七猫 · api-store.qmplaylet.com、api-read.qmplaylet.com、*.wtzw.com\n星芽 · app.whjzjx.cn、u.shytkjgs.com、qiniu.rongjuwh.cn、http://qcapp.xingya.com.cn、http://qiniu.jxkfxz.com\n喜番 · tube.e.kuaishou.com、*.adukwai.com\n河马 · www.kuaikaw.cn、freevideo.zqqds.cn、seoali.zqkanshu.com、*.cbread.cn\n好看 · sv.baidu.com、*.bdstatic.com\n围观 · api.drama.9ddm.com、*.cdn.drama.9ddm.com\n柚漫 · yo.baidu.com、*.bdstatic.com\n火龙 · pbacc.kairos.qq.com、h5vv6.video.qq.com、*.tc.qq.com、vcover-vt-pic.puui.qpic.cn\n红果 · api5-normal-sinfonlineb.fqnovel.com、ib.snssdk.com、*.fqnovelpic.com\n抖音 · api5-normal-c-hl.amemv.com、*.douyinpic.com、*.douyinvod.com"
   }
 }

@@ -1,21 +1,107 @@
 # Muvyo短剧
 
-通过 Vyo 虚拟库浏览和播放自建短剧服务提供的内容。当前支持七猫推荐、新剧、搜索和按集播放。
+使用你有权访问的来源，在 Vyo 虚拟库浏览十个短剧平台的分类、搜索与分集。插件直接请求清单声明的站点，无需部署额外的内容服务。
 
-1. 在 NAS 启动自建内容服务。
-2. 打开「Muvyo短剧」设置，填写 Muvyo 容器可访问的服务地址，例如 `http://192.168.1.20:25567`。
-3. 在「封面 & 虚拟库」创建虚拟库，选择「Muvyo短剧」及默认分类。
+## 安装
 
-需要 Muvyo 4.0.8 或更新版本。[NAS 内容服务部署说明](https://gitee.com/balge/shortdrama/blob/7fe6637f5d2d5a88854592bc5042508370be4e68/mediavault/README.md)
+需要 Muvyo 4.0.8 或更新版本。在「设置中心 → 插件 → 第三方插件 → 插件仓库」刷新仓库，打开 Muvyo短剧，选择安装或更新并确认联网权限。然后在「封面 & 虚拟库」中选择「Muvyo短剧」和需要的分类。
 
-## 授权访问的网站
+红果及部分抖音视频使用内存媒体，需要宿主支持这种播放方式。抖音直出 MP4 及其它 HTTP(S) 资源通过授权地址交给宿主播放。
 
-Muvyo 插件访问「连接设置」中填写的 NAS 服务地址。NAS 服务访问以下 HTTPS 域名。
+## 授权网站
 
-| 域名 | 用途 |
+| 平台 | 授权域名规则 |
 | --- | --- |
-| `api-store.qmplaylet.com` | 七猫推荐、新剧、搜索和详情 |
-| `api-read.qmplaylet.com` | 七猫分集目录与播放信息 |
-| `cdn.wtzw.com` | 剧集封面 |
-| `cdn-vod-playlet.wtzw.com` | 视频文件、HLS 清单和分片 |
-| `api-gw.wtzw.com` | 标准 HLS 播放密钥 |
+| 七猫 | `api-store.qmplaylet.com`、`api-read.qmplaylet.com`、`*.wtzw.com` |
+| 星芽 | `app.whjzjx.cn`、`u.shytkjgs.com`、`qiniu.rongjuwh.cn`、`http://qcapp.xingya.com.cn`、`http://qiniu.jxkfxz.com` |
+| 喜番 | `tube.e.kuaishou.com`、`*.adukwai.com` |
+| 河马 | `www.kuaikaw.cn`、`freevideo.zqqds.cn`、`seoali.zqkanshu.com`、`*.cbread.cn` |
+| 好看 | `sv.baidu.com`、`*.bdstatic.com` |
+| 围观 | `api.drama.9ddm.com`、`*.cdn.drama.9ddm.com` |
+| 柚漫 | `yo.baidu.com`、`*.bdstatic.com` |
+| 火龙 | `pbacc.kairos.qq.com`、`h5vv6.video.qq.com`、`*.tc.qq.com`、`vcover-vt-pic.puui.qpic.cn` |
+| 红果 | `api5-normal-sinfonlineb.fqnovel.com`、`ib.snssdk.com`、`*.fqnovelpic.com` |
+| 抖音 | `api5-normal-c-hl.amemv.com`、`*.douyinpic.com`、`*.douyinvod.com` |
+
+`*.` 为子域名规则。显式列出的两个 HTTP 地址由星芽提供。
+
+## 第三方许可
+
+### pako
+
+```text
+(The MIT License)
+
+Copyright (C) 2014-2017 by Vitaly Puzrin and Andrei Tuputcyn
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+```
+
+### @noble/ciphers
+
+```text
+The MIT License (MIT)
+
+Copyright (c) 2022 Paul Miller (https://paulmillr.com)
+Copyright (c) 2016 Thomas Pornin <pornin@bolet.org>
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the “Software”), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+```
+
+### awasm-noble
+
+```text
+The MIT License (MIT)
+
+Copyright (c) 2026 Paul Miller (https://paulmillr.com)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the “Software”), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+```
