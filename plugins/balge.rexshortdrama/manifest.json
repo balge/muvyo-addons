@@ -2,12 +2,12 @@
   "api": 1,
   "id": "balge.rexshortdrama",
   "name": "Muvyo短剧",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "min_mv_version": "4.0.8",
   "author": "balge",
   "entry": "main.js",
   "description": "从十个短剧平台的接口获取目录和详情，并访问授权的封面与播放 CDN。",
-  "release_notes": "新增可选的解密播放服务地址。红果以及需要解密的抖音分集通过 NAS 播放，普通抖音 MP4 仍直连。",
+  "release_notes": "修复 Muvyo 4.2.1 虚拟库只显示首批短剧的问题，保留各平台原有的分页条数。",
   "permissions": {
     "domains": [
       "*.qmplaylet.com",
