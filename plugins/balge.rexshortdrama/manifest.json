@@ -2,12 +2,12 @@
   "api": 1,
   "id": "balge.rexshortdrama",
   "name": "Muvyo短剧",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "min_mv_version": "4.0.8",
   "author": "balge",
   "entry": "main.js",
   "description": "从十个短剧平台的接口获取目录和详情，并访问授权的封面与播放 CDN。",
-  "release_notes": "修复红果剧集详情的 HTTPS 封面，详情暂缺封面时使用同一作品的列表封面。修复火龙在插件沙箱中无法发起播放请求的问题。",
+  "release_notes": "新增可选的解密播放服务地址。红果以及需要解密的抖音分集通过 NAS 播放，普通抖音 MP4 仍直连。",
   "permissions": {
     "domains": [
       "*.qmplaylet.com",
@@ -40,7 +40,11 @@
       "api5-normal-c-hl.amemv.com",
       "*.douyinpic.com",
       "*.douyinvod.com"
-    ]
+    ],
+    "service": {
+      "label": "解密播放服务地址",
+      "help": "可选。填写你部署的 hongguo-api 地址，例如 http://192.168.1.10:25566。"
+    }
   },
   "capabilities": {
     "content": {
