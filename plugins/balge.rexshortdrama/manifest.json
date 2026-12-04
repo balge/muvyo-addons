@@ -2,12 +2,12 @@
   "api": 1,
   "id": "balge.rexshortdrama",
   "name": "Muvyo短剧",
-  "version": "0.2.3",
+  "version": "0.2.5",
   "min_mv_version": "4.0.8",
   "author": "balge",
   "entry": "main.js",
   "description": "从十个短剧平台的接口获取目录和详情，并访问授权的封面与播放 CDN。",
-  "release_notes": "修复 Muvyo 4.2.1 虚拟库只显示首批短剧的问题，保留各平台原有的分页条数。",
+  "release_notes": "同步 Rex 红果 4.0.6 的批量详情接口。本地视频转码改为由同一个 hongguo-api 镜像输出 H.264/AAC HLS。",
   "permissions": {
     "domains": [
       "*.qmplaylet.com",
@@ -42,10 +42,19 @@
       "*.douyinvod.com"
     ],
     "service": {
-      "label": "解密播放服务地址",
-      "help": "可选。填写你部署的 hongguo-api 地址，例如 http://192.168.1.10:25566。"
+      "label": "播放服务地址",
+      "help": "红果播放和本地视频转码都填写同一个 hongguo-api 地址，例如 http://192.168.1.10:25566。"
     }
   },
+  "config": [
+    {
+      "key": "local_transcode",
+      "label": "本地视频转码",
+      "type": "bool",
+      "default": "false",
+      "help": "由同一个 hongguo-api 镜像内的 FFmpeg 解码视频并输出 H.264/AAC。适用于红果和经播放服务处理的抖音分集。"
+    }
+  ],
   "capabilities": {
     "content": {
       "categories": true,

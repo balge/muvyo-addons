@@ -19,12 +19,12 @@
  },
  "payload": {
   "plugin_id": "balge.rexshortdrama",
-  "version": "0.2.3",
+  "version": "0.2.5",
   "files": {
-   "README.md": "3a4a1a21ec46584c55d74c991df48206c2001d5f0c89eab3b903372000ff7824",
-   "encrypted.json": "fffbcac84ddf5561edb2e85386beaeaabb1b2170419a59122f194ac4523030a9",
-   "manifest.json": "b19b4d3374122c31ebab7ac0fd9e261b835417395e7703b16041d2351fb702e7"
+   "README.md": "9791331e0c19ed20a8c65f867320e51d18a5f93d6034fe07211bdcb53d0e4427",
+   "encrypted.json": "b3783556d209db23234f5d265ec44151361fcd6ba3e26457ef05c39127c96fd0",
+   "manifest.json": "98b33f1ba0412a533b6f09fd81f4545e3b7486ec8ac4d65fef281dad827ab376"
   }
  },
- "signature": "9AYLo3AqtjBhXKoQGqxtoLdufodj3EfnxeBgWb7BMwRZYdYXBVdRhs6BU9vCBz4f2zImVMm6hJlO+pSZTPBUAw=="
+ "signature": "6WgR1BAdECeC6GAs5Ze9MAl7IGmsPX1vgZe3Ikdm4qsU+49OMvYgv11ZeS+X8OFZ+aEvokVeGyenptklgDh3Cg=="
 }
