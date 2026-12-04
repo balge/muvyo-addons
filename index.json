@@ -1,11 +1,11 @@
 {
  "name": "Muvyo短剧",
- "sequence": 20,
+ "sequence": 21,
  "plugins": [
   {
    "id": "balge.rexshortdrama",
    "name": "Muvyo短剧",
-   "version": "0.2.6",
+   "version": "0.2.7",
    "description": "从十个短剧平台的接口获取目录和详情，并访问授权的封面与播放 CDN。",
    "author": "balge",
    "path": "plugins/balge.rexshortdrama",

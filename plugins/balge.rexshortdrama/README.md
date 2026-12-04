@@ -6,7 +6,7 @@
 
 需要 Muvyo 4.0.8 或更新版本。在「设置中心 → 插件 → 第三方插件 → 插件仓库」刷新仓库，打开 Muvyo短剧，选择安装或更新并确认联网权限。然后在「封面 & 虚拟库」中选择「Muvyo短剧」和需要的分类。
 
-红果和需要解密的抖音分集使用「播放服务地址」。将 Muvyo 服务端可访问的 `hongguo-api` 解密 MP4 服务地址填入插件设置，例如 `http://192.168.1.10:25566`。0.2.6 已移除本地视频转码开关和 FFmpeg/HLS 流程，始终通过 `/stream` 播放解密 MP4。其他平台和抖音普通 MP4 继续使用直链。未配置服务地址时仍可浏览、搜索和翻页。
+红果和需要解密的抖音分集使用「播放服务地址」。将 Muvyo 服务端可访问的 `hongguo-api` 解密 MP4 服务地址填入插件设置，例如 `http://192.168.1.10:25566`。0.2.7 补齐红果 signed ByteDance 封面域名授权，并让缺失的分集封面回退作品详情封面；0.2.6 已移除本地视频转码开关和 FFmpeg/HLS 流程，始终通过 `/stream` 播放解密 MP4。其他平台和抖音普通 MP4 继续使用直链。未配置服务地址时仍可浏览、搜索和翻页。
 
 ## 授权网站
 
@@ -20,7 +20,7 @@
 | 围观 | `api.drama.9ddm.com`、`*.cdn.drama.9ddm.com` |
 | 柚漫 | `yo.baidu.com`、`*.bdstatic.com` |
 | 火龙 | `pbacc.kairos.qq.com`、`h5vv6.video.qq.com`、`*.tc.qq.com`、`vcover-vt-pic.puui.qpic.cn` |
-| 红果 | `api5-normal-sinfonlineb.fqnovel.com`、`ib.snssdk.com`、`*.fqnovelpic.com`、`p3-novel.byteimg.com`、`p6-novel.byteimg.com` |
+| 红果 | `api5-normal-sinfonlineb.fqnovel.com`、`ib.snssdk.com`、`*.fqnovelpic.com`、`*.byteimg.com` |
 | 抖音 | `api5-normal-c-hl.amemv.com`、`*.douyinpic.com`、`*.douyinvod.com` |
 
 `*.` 为子域名规则。显式列出的两个 HTTP 地址由星芽提供。
